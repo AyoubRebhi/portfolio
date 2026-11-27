@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Ayoub Rebhi — AI Software Engineer · Full-Stack · Cloud &amp; DevOps</title>
+    <meta
+      name="description"
+      content="Ayoub Rebhi, AI Software Engineer (ESPRIT 2026). I build LLM-powered applications end to end: multi-agent workflows with LangGraph, RAG pipelines, FastAPI backends, React/Next.js frontends, and the Docker, CI/CD and AWS infrastructure that ships them."
+    />
+    <meta name="author" content="Ayoub Rebhi" />
+    <meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#090e16" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Ayoub Rebhi — AI Software Engineer" />
+    <meta
+      property="og:description"
+      content="Building LLM-powered software end to end: AI agents, RAG, full-stack development and Cloud/DevOps."
+    />
+    <meta property="og:site_name" content="Ayoub Rebhi" />
+    <meta name="twitter:card" content="summary" />
+    <!-- After deploying, add: <link rel="canonical" href="https://YOUR-DOMAIN/" /> and og:url / og:image -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ayoub Rebhi",
+        "jobTitle": "AI Software Engineer",
+        "address": { "@type": "PostalAddress", "addressLocality": "Ariana", "addressCountry": "TN" },
+        "alumniOf": ["ESPRIT", "ISIG Kairouan"],
+        "sameAs": [
+          "https://github.com/AyoubRebhi",
+          "https://www.linkedin.com/in/ayoub-rebhi-257971200/"
+        ]
+      }
+    </script>
+
+    <script>
+      // Apply saved or system theme before first paint to avoid a flash
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>Ayoub Rebhi — AI Software Engineer. Please enable JavaScript to view this portfolio.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

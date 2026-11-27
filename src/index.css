@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 247 249 252;
+    --surface: 255 255 255;
+    --subtle: 241 245 249;
+    --ink: 15 23 42;
+    --muted: 71 85 105;
+    --line: 226 232 240;
+    --accent: 8 145 178; /* cyan-600: fills, borders, icons */
+    --accent-ink: 14 116 144; /* cyan-700: accent text (AA on white) */
+    --accent-soft: 236 254 255; /* cyan-50 */
+    --violet: 99 102 241;
+    color-scheme: light;
+  }
+
+  .dark {
+    --bg: 9 14 22;
+    --surface: 15 22 34;
+    --subtle: 20 29 44;
+    --ink: 226 232 240;
+    --muted: 148 163 184;
+    --line: 33 45 64;
+    --accent: 34 211 238;
+    --accent-ink: 103 232 249;
+    --accent-soft: 14 34 46;
+    --violet: 129 140 248;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-bg font-sans text-ink antialiased transition-colors duration-300;
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.22);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8;
+  }
+
+  .card {
+    @apply rounded-2xl border border-line bg-surface shadow-card;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-accent-ink;
+  }
+
+  /* Subtle dotted grid used behind the hero */
+  .bg-grid {
+    background-image: radial-gradient(rgb(var(--ink) / 0.07) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  /* Scroll-reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.6s ease,
+      transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
